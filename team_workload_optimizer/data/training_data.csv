@@ -1,0 +1,601 @@
+complexity,category,priority,required_skills,actual_hours
+Medium,Backend,Critical,Django|Python|Data Analysis,12.0
+Hard,Documentation,High,Linux,12.7
+Medium,Testing/QA,Medium,Python|Testing|Automation,7.1
+Medium,Documentation,Critical,Linux,6.5
+Hard,Testing/QA,Critical,Python|Testing|Automation,22.1
+Hard,Documentation,High,Linux|API Design,14.4
+Medium,Testing/QA,Low,Testing,7.6
+Medium,Frontend,Critical,JavaScript,9.3
+Easy,Design,Medium,HTML/CSS|CI/CD,2.8
+Hard,Frontend,Critical,HTML/CSS|JavaScript,19.6
+Easy,Design,Low,UI/UX,1.9
+Hard,DevOps,High,AWS|Docker|CI/CD|HTML/CSS,22.4
+Medium,Documentation,Low,Linux|Docker|API Design,5.3
+Medium,Backend,Low,API Design|SQL|Django,9.0
+Easy,Data/ML,Low,SQL,3.5
+Medium,Design,Critical,UI/UX,7.5
+Easy,DevOps,High,CI/CD|Linux|AWS,4.0
+Medium,Backend,Medium,API Design|Django,8.6
+Easy,Design,Low,UI/UX,1.9
+Easy,Documentation,Critical,API Design|Docker,2.0
+Medium,Design,Medium,UI/UX|HTML/CSS,6.2
+Easy,Design,Medium,UI/UX,2.7
+Medium,DevOps,Low,CI/CD|Docker|AWS|Linux,9.3
+Hard,Data/ML,Medium,SQL|Machine Learning,38.8
+Hard,Backend,Low,API Design|Django|SQL,20.5
+Easy,Data/ML,Medium,Data Analysis|Machine Learning|SQL|Python|Automation,5.0
+Medium,DevOps,Critical,AWS|Docker|CI/CD|Linux|JavaScript,16.6
+Hard,Testing/QA,Medium,Python|Automation|Testing,18.0
+Hard,Documentation,Medium,API Design|HTML/CSS,9.5
+Hard,Testing/QA,Low,Python|Automation|Testing,21.3
+Medium,Backend,Critical,API Design|SQL,11.3
+Easy,Backend,Critical,Python,3.8
+Medium,Design,Low,HTML/CSS|UI/UX,7.6
+Hard,Frontend,Medium,JavaScript|HTML/CSS,19.5
+Medium,Backend,Critical,SQL,8.6
+Easy,Testing/QA,Critical,Python|Automation|Testing|API Design,3.9
+Medium,Backend,Critical,Python|SQL,10.8
+Hard,DevOps,Medium,CI/CD,16.1
+Easy,Testing/QA,High,Python|Testing,2.9
+Medium,DevOps,High,CI/CD|AWS|Linux|Docker,7.7
+Medium,Data/ML,High,Data Analysis|Python|SQL|Machine Learning,13.0
+Hard,Data/ML,Medium,Python|Machine Learning,33.0
+Easy,Frontend,Critical,React|Testing,4.7
+Easy,Data/ML,Medium,Data Analysis|Machine Learning|SQL|Python|JavaScript,4.8
+Easy,DevOps,Low,Docker|AWS|Linux|CI/CD,3.6
+Hard,Data/ML,Critical,Machine Learning|SQL|Data Analysis|Python,40.2
+Easy,Documentation,Medium,Docker,1.5
+Easy,Backend,Critical,API Design|Django,4.4
+Hard,Frontend,Critical,React|HTML/CSS,21.2
+Medium,Design,High,UI/UX|HTML/CSS,7.8
+Easy,Testing/QA,Low,Automation,3.3
+Medium,Testing/QA,High,Testing|Automation,7.7
+Hard,Data/ML,High,Python|Data Analysis|SQL|Machine Learning,31.8
+Medium,Frontend,Critical,React|HTML/CSS|JavaScript,11.5
+Hard,Design,Critical,HTML/CSS|Testing,24.1
+Hard,DevOps,Low,Linux|CI/CD|Docker,22.5
+Hard,Documentation,Critical,API Design,10.9
+Easy,Testing/QA,High,Automation,2.0
+Hard,DevOps,High,CI/CD|Linux|AWS|Docker,18.9
+Medium,Design,Low,UI/UX|HTML/CSS,8.1
+Hard,Design,Critical,HTML/CSS|UI/UX,17.9
+Easy,Data/ML,Low,SQL,3.6
+Medium,Backend,High,API Design|Python|SQL|Django,13.3
+Hard,Data/ML,Medium,Machine Learning,17.3
+Medium,Design,Low,HTML/CSS|UI/UX,5.4
+Medium,Testing/QA,Medium,Automation,7.8
+Easy,Design,Critical,HTML/CSS,2.7
+Easy,Design,Critical,HTML/CSS|UI/UX,3.4
+Hard,DevOps,Critical,Docker|React,23.3
+Hard,Design,Low,HTML/CSS|Python,17.6
+Medium,Backend,Critical,SQL|Django|Python|API Design,11.9
+Medium,Backend,Critical,API Design|Django|Python|SQL,15.3
+Medium,Backend,Low,SQL|API Design|Python|Django,11.9
+Medium,Testing/QA,Critical,Testing|Python|React,7.0
+Easy,Documentation,Medium,Linux,1.6
+Hard,Frontend,Medium,HTML/CSS|React,18.3
+Medium,Frontend,High,JavaScript|HTML/CSS|React|Machine Learning,10.7
+Medium,Testing/QA,Low,Python,8.0
+Medium,Backend,Critical,API Design|Python|SQL,8.6
+Easy,Data/ML,Critical,Machine Learning,5.2
+Medium,Data/ML,Medium,Machine Learning|SQL|Data Analysis,11.3
+Medium,DevOps,Low,AWS|CI/CD,10.6
+Hard,Data/ML,Low,SQL|Machine Learning|Python|Data Analysis,23.7
+Easy,Data/ML,Medium,Python,4.1
+Easy,Backend,Medium,Django|Python,3.5
+Hard,Testing/QA,Critical,Python|Testing,15.5
+Hard,Testing/QA,Medium,Python,14.9
+Medium,Design,High,UI/UX|HTML/CSS|Automation,9.2
+Easy,Design,High,HTML/CSS|UI/UX,2.5
+Hard,Design,Critical,HTML/CSS|UI/UX,17.2
+Hard,Data/ML,Low,Machine Learning,21.1
+Hard,Data/ML,Low,Machine Learning|Data Analysis|SQL|Python,18.8
+Easy,Testing/QA,Medium,Python,2.6
+Medium,Design,Critical,HTML/CSS|UI/UX,9.1
+Hard,Documentation,Medium,Docker,14.7
+Hard,Data/ML,High,Machine Learning|Python,23.0
+Hard,Backend,Medium,Django|Python|SQL|HTML/CSS,22.7
+Medium,Backend,Medium,Python|Django,8.6
+Medium,Backend,High,Python|API Design|Django|SQL,8.1
+Hard,Frontend,Critical,JavaScript|React,18.1
+Medium,DevOps,High,CI/CD|Docker,12.4
+Easy,Documentation,High,API Design|Data Analysis,1.9
+Hard,Design,Critical,UI/UX,15.7
+Easy,Documentation,Low,Linux|Docker,2.0
+Medium,Documentation,Critical,Docker,4.3
+Hard,Backend,Low,Django|Python|SQL|API Design,29.6
+Easy,Frontend,Critical,JavaScript|React|HTML/CSS,3.6
+Medium,Backend,Medium,SQL,13.5
+Easy,Design,High,HTML/CSS|UI/UX,2.8
+Easy,Documentation,Low,Docker|API Design|Linux,2.0
+Medium,Design,High,UI/UX,5.9
+Medium,DevOps,Low,Linux|AWS|Machine Learning,11.7
+Easy,Backend,Low,Python|Django|SQL,3.6
+Hard,Documentation,Critical,Linux|Docker,10.0
+Hard,Testing/QA,Medium,Automation,18.2
+Easy,DevOps,High,AWS|CI/CD|Linux|Docker,4.3
+Hard,Documentation,High,Docker|API Design|Linux,12.0
+Hard,Frontend,Critical,HTML/CSS|JavaScript,27.0
+Medium,Testing/QA,Medium,Automation|Testing|Python|UI/UX,7.7
+Easy,Documentation,Low,Docker,1.7
+Easy,Backend,Low,API Design,3.8
+Medium,Backend,Medium,API Design,10.1
+Easy,Data/ML,Medium,Machine Learning|CI/CD,4.0
+Easy,Frontend,Medium,JavaScript|React,3.2
+Easy,Frontend,Medium,React|JavaScript|HTML/CSS,3.8
+Easy,Frontend,Medium,HTML/CSS|React|JavaScript,3.3
+Easy,Backend,Critical,Django|SQL|API Design|Python,5.6
+Medium,DevOps,High,Docker|CI/CD|AWS|Linux,9.3
+Easy,Design,Low,HTML/CSS|UI/UX,3.4
+Hard,Backend,Medium,SQL,22.1
+Medium,Data/ML,Low,Data Analysis|Python|SQL,11.4
+Medium,DevOps,Low,AWS|CI/CD|Docker|Linux,9.7
+Easy,Documentation,High,API Design|Docker|Linux,2.1
+Hard,Documentation,Low,Linux|Docker,11.1
+Medium,Data/ML,High,Machine Learning,11.8
+Medium,DevOps,Critical,AWS|Linux|Docker|CI/CD,11.5
+Medium,DevOps,High,Docker|Linux|CI/CD,9.9
+Medium,Design,Critical,UI/UX|HTML/CSS,8.5
+Medium,Backend,Critical,API Design,10.7
+Easy,Documentation,Medium,Docker|API Design|Linux,2.2
+Medium,Frontend,Low,JavaScript|React|HTML/CSS,10.4
+Medium,Data/ML,High,SQL|Machine Learning|Data Analysis|Python,11.6
+Easy,Testing/QA,Low,Python|Automation,2.8
+Hard,Design,High,UI/UX|HTML/CSS,19.5
+Medium,Data/ML,Low,SQL|Machine Learning|Data Analysis,11.7
+Easy,Frontend,Medium,JavaScript,3.3
+Easy,DevOps,Low,AWS,2.7
+Easy,Design,Critical,UI/UX,2.8
+Easy,Testing/QA,Low,Python|Testing,2.0
+Easy,DevOps,Low,Linux|Docker,3.7
+Hard,Documentation,Medium,Linux|API Design|Docker,11.5
+Hard,Data/ML,Low,SQL|Machine Learning|Data Analysis,24.2
+Medium,Backend,Critical,Django|SQL|API Design,11.9
+Easy,Backend,Critical,Python|Django|SQL|API Design,4.0
+Easy,Frontend,High,React|JavaScript,4.0
+Hard,Frontend,High,React|HTML/CSS,19.3
+Hard,Frontend,Low,HTML/CSS|React|JavaScript,19.0
+Medium,Data/ML,High,Machine Learning|Python,13.9
+Easy,Design,Critical,HTML/CSS,2.8
+Easy,Documentation,Low,Linux,1.8
+Medium,Backend,Medium,SQL|Django|Python,6.1
+Easy,Data/ML,Medium,SQL|Machine Learning|Python|Data Analysis,6.6
+Hard,Data/ML,High,Data Analysis|Python|Machine Learning|SQL,29.6
+Easy,Testing/QA,Critical,Testing|Python|Automation|JavaScript,3.6
+Hard,Testing/QA,Medium,Testing|Automation,16.3
+Medium,DevOps,High,Linux|AWS|CI/CD,10.6
+Medium,DevOps,Low,CI/CD|Linux,8.2
+Easy,Design,High,HTML/CSS,3.3
+Medium,Data/ML,Medium,Data Analysis,10.6
+Medium,Data/ML,Medium,Data Analysis|Machine Learning,11.1
+Medium,Design,Low,HTML/CSS,6.8
+Easy,Documentation,Medium,Linux,1.5
+Easy,Documentation,High,Docker|Linux|API Design,2.3
+Easy,Frontend,Critical,React|HTML/CSS,3.6
+Medium,Documentation,Low,Linux,4.2
+Easy,Documentation,High,Docker|Linux,2.3
+Hard,DevOps,Medium,CI/CD|Linux,18.0
+Easy,Testing/QA,Medium,Python|Automation|Testing,2.6
+Hard,Documentation,Critical,Docker,15.1
+Easy,DevOps,High,Docker|AWS,4.4
+Hard,DevOps,Critical,AWS|Linux|Docker,30.0
+Hard,Frontend,Low,HTML/CSS|JavaScript,16.0
+Medium,Documentation,Low,Docker|Linux,5.1
+Hard,Documentation,Low,API Design,9.7
+Hard,Testing/QA,Low,Python|Testing,16.5
+Medium,Data/ML,High,SQL,10.8
+Medium,Backend,Low,API Design,10.4
+Easy,Frontend,Medium,HTML/CSS|React,2.6
+Medium,Documentation,Critical,API Design|Linux,4.8
+Easy,Frontend,Critical,HTML/CSS|React,3.1
+Easy,Testing/QA,Low,Testing,2.5
+Medium,Testing/QA,High,Automation|Python|Testing,7.5
+Hard,Testing/QA,High,Testing,20.6
+Hard,DevOps,Medium,CI/CD,24.5
+Easy,Data/ML,Medium,Machine Learning|Python|SQL|Django,5.5
+Hard,Frontend,Low,React|HTML/CSS,20.3
+Medium,Backend,Low,Django|Python|SQL|API Design,10.0
+Medium,Documentation,Medium,Docker,6.9
+Easy,Data/ML,High,SQL|Python|Data Analysis,4.0
+Hard,Frontend,Critical,JavaScript|React,23.0
+Medium,Frontend,Medium,HTML/CSS|React|Python,8.7
+Medium,Frontend,Critical,HTML/CSS,10.4
+Hard,Documentation,Medium,Docker,9.0
+Medium,Frontend,Low,HTML/CSS,7.1
+Easy,Backend,Low,Django,2.9
+Easy,Documentation,High,API Design|Linux,2.0
+Hard,DevOps,High,Linux|SQL,15.2
+Hard,Data/ML,Low,SQL|Python|Machine Learning|Data Analysis|UI/UX,30.8
+Hard,Backend,Medium,Django,19.1
+Medium,Design,Critical,HTML/CSS|UI/UX,8.6
+Medium,Documentation,Medium,Docker|Django,6.5
+Medium,Design,Critical,UI/UX|HTML/CSS,8.2
+Hard,Data/ML,Critical,SQL|Data Analysis|Python|Machine Learning,28.1
+Medium,Data/ML,High,SQL|Python,15.2
+Medium,Data/ML,Low,Python|Data Analysis|Machine Learning|SQL,10.5
+Hard,Design,Low,UI/UX|HTML/CSS|Automation,15.7
+Hard,Documentation,Critical,Docker|API Design,13.7
+Easy,Backend,Medium,API Design|Python|Django|Machine Learning,4.3
+Hard,Documentation,Medium,Linux|API Design|Docker|HTML/CSS,12.3
+Medium,Frontend,Medium,HTML/CSS,7.2
+Medium,Design,Low,UI/UX|HTML/CSS|Django,8.1
+Medium,Testing/QA,Medium,Automation|Python,5.1
+Easy,Backend,Medium,Django|SQL|API Design|Python,4.0
+Medium,Data/ML,High,Machine Learning|Data Analysis,11.6
+Medium,Frontend,Low,React,6.0
+Easy,Testing/QA,High,Automation|Django,3.5
+Hard,Frontend,Medium,JavaScript|React,28.9
+Medium,Documentation,High,Docker|React,4.6
+Hard,Testing/QA,High,Testing,16.7
+Easy,DevOps,Medium,AWS|CI/CD|Linux|Docker,4.1
+Hard,Design,High,UI/UX|HTML/CSS,19.7
+Hard,Data/ML,Medium,Data Analysis|Python,30.6
+Hard,Data/ML,Low,Machine Learning|Data Analysis|Python,25.3
+Hard,Design,Medium,UI/UX|HTML/CSS,20.4
+Medium,Testing/QA,High,Python|Testing,8.2
+Easy,Backend,Low,API Design|Django|SQL,3.4
+Easy,Data/ML,Low,SQL|Data Analysis,4.3
+Easy,Documentation,Critical,Docker|API Design|JavaScript,2.6
+Hard,Frontend,Medium,React|HTML/CSS,26.9
+Hard,Frontend,High,React|HTML/CSS|JavaScript,25.0
+Medium,DevOps,Critical,CI/CD|Docker|Testing,11.0
+Medium,Data/ML,Low,Data Analysis|Python|Docker,10.8
+Easy,Design,Low,UI/UX|HTML/CSS,2.4
+Hard,Testing/QA,Low,Automation|Python|API Design,14.2
+Medium,Frontend,Low,JavaScript|React,7.8
+Easy,Frontend,Medium,JavaScript|HTML/CSS|React,3.4
+Hard,Design,Critical,HTML/CSS|UI/UX,21.2
+Medium,Documentation,Critical,API Design|Docker,4.7
+Easy,Testing/QA,Medium,Python|Automation|Django,2.2
+Hard,DevOps,High,Docker|AWS|UI/UX,29.2
+Medium,Data/ML,Medium,SQL,11.7
+Medium,Design,Low,UI/UX|HTML/CSS,6.3
+Easy,Frontend,High,HTML/CSS|React,3.5
+Medium,Backend,Low,SQL|Django|Python|API Design,11.1
+Medium,Frontend,Medium,React|JavaScript|HTML/CSS,9.2
+Medium,Data/ML,High,Data Analysis|Machine Learning,10.5
+Medium,Frontend,High,JavaScript|HTML/CSS,8.7
+Hard,Documentation,High,Docker|API Design|Linux|Testing,15.1
+Medium,Testing/QA,Medium,Automation|Python|CI/CD,7.1
+Hard,Frontend,Critical,React|JavaScript|HTML/CSS,23.8
+Easy,Documentation,Critical,Linux|Docker,2.3
+Easy,Data/ML,Low,Data Analysis,3.5
+Hard,Backend,Low,Python|Django|SQL,21.1
+Easy,Design,Medium,UI/UX|HTML/CSS,2.5
+Easy,Data/ML,Critical,Machine Learning,4.4
+Hard,Design,Critical,UI/UX|HTML/CSS,18.4
+Medium,Design,Medium,HTML/CSS|UI/UX,7.1
+Easy,Design,Critical,UI/UX,2.0
+Easy,Frontend,Low,React|JavaScript,3.0
+Hard,Design,High,UI/UX,16.7
+Medium,Backend,Low,API Design,7.1
+Easy,Testing/QA,Medium,Python|Testing,2.7
+Easy,Design,High,UI/UX|HTML/CSS,2.6
+Easy,Testing/QA,Medium,Python|Automation|SQL,3.1
+Hard,Frontend,Low,React,12.0
+Easy,Documentation,High,Linux,1.7
+Hard,Documentation,High,API Design,8.7
+Medium,Design,Low,UI/UX|HTML/CSS,7.5
+Easy,Frontend,High,HTML/CSS|JavaScript,3.3
+Medium,Testing/QA,High,Testing|Automation|Python,8.1
+Medium,Frontend,Critical,React,10.0
+Hard,Design,Low,HTML/CSS|UI/UX,20.4
+Easy,Backend,Critical,SQL|API Design|Python,4.3
+Hard,DevOps,Critical,CI/CD|Linux|AWS|Docker,23.0
+Easy,DevOps,Medium,Linux,3.8
+Easy,DevOps,Medium,CI/CD|Linux,3.8
+Easy,Backend,Medium,Python|SQL|Django,3.3
+Medium,Design,Medium,HTML/CSS|UI/UX,7.5
+Medium,Data/ML,Critical,Data Analysis,12.1
+Medium,Backend,Medium,Django,9.0
+Easy,Design,Critical,HTML/CSS|UI/UX,3.1
+Hard,Backend,Critical,Python|Django|React,21.4
+Hard,Data/ML,Low,Python|Data Analysis,22.0
+Hard,Design,Low,UI/UX|HTML/CSS,15.1
+Medium,Documentation,High,Linux|API Design|Docker,5.8
+Easy,Frontend,Critical,HTML/CSS,3.7
+Hard,Design,Critical,HTML/CSS,19.6
+Medium,Design,High,HTML/CSS|UI/UX,9.0
+Medium,Data/ML,High,Machine Learning|Python|Django,11.1
+Medium,DevOps,High,Linux,7.3
+Easy,Testing/QA,Medium,Automation|Python,2.7
+Hard,Frontend,Critical,HTML/CSS|React,17.6
+Medium,DevOps,High,CI/CD|Docker|AWS,8.7
+Medium,Testing/QA,High,Automation|Python|Machine Learning,10.0
+Easy,Frontend,Low,JavaScript|React,2.9
+Easy,Frontend,High,HTML/CSS|API Design,3.6
+Medium,DevOps,Medium,Linux|Docker,9.0
+Hard,Frontend,Medium,React|JavaScript|HTML/CSS,20.5
+Medium,DevOps,Medium,CI/CD|Linux|AWS|Docker,11.4
+Easy,DevOps,Medium,Docker|CI/CD|AWS,3.1
+Hard,Testing/QA,High,Automation|Python|Testing,21.1
+Medium,Frontend,High,JavaScript|HTML/CSS,8.2
+Easy,Testing/QA,Low,Python|Automation,2.8
+Easy,Documentation,High,Docker|Linux|API Design,2.4
+Easy,DevOps,Critical,Docker|AWS|Linux,4.4
+Medium,Frontend,Medium,React,8.2
+Easy,Design,High,UI/UX|HTML/CSS|Linux,2.8
+Medium,Frontend,Low,React|HTML/CSS,10.7
+Medium,Testing/QA,High,Python,7.1
+Easy,Backend,Medium,Django|SQL,2.9
+Medium,DevOps,Low,Linux,5.8
+Easy,Testing/QA,Critical,Automation,2.8
+Hard,Testing/QA,High,Testing|Python|Automation|HTML/CSS,17.3
+Easy,Documentation,Critical,Linux|Docker|API Design,2.5
+Hard,Design,Low,HTML/CSS,13.3
+Easy,DevOps,High,AWS|CI/CD|Docker,4.5
+Easy,Design,High,HTML/CSS|UI/UX,3.2
+Easy,Design,High,HTML/CSS,2.2
+Hard,Documentation,High,API Design|Linux,10.0
+Easy,Frontend,Low,HTML/CSS|JavaScript|React|Automation,3.0
+Easy,DevOps,Medium,Linux|CI/CD,3.1
+Medium,Frontend,Medium,JavaScript|React|HTML/CSS,8.4
+Medium,Data/ML,Critical,Machine Learning|Python,13.4
+Easy,Testing/QA,Medium,Automation,2.6
+Easy,Frontend,Medium,HTML/CSS|JavaScript|React|Automation,3.8
+Medium,Testing/QA,Low,Automation,6.9
+Medium,Design,High,UI/UX,6.4
+Easy,Design,Medium,HTML/CSS,2.6
+Hard,Documentation,High,API Design|Docker|Linux,18.0
+Easy,DevOps,Medium,CI/CD|Linux,4.0
+Easy,Frontend,Low,JavaScript|HTML/CSS,4.0
+Medium,Data/ML,Low,Python,10.1
+Medium,Backend,Low,Django,8.8
+Hard,Data/ML,Critical,Data Analysis|SQL,30.5
+Hard,Documentation,Critical,API Design|Docker|UI/UX,15.2
+Medium,Frontend,Low,JavaScript|HTML/CSS|Data Analysis,9.1
+Medium,DevOps,Medium,CI/CD|Docker,7.7
+Medium,Testing/QA,Medium,Testing,8.1
+Medium,Documentation,High,Linux,5.1
+Hard,Frontend,Critical,HTML/CSS|React|JavaScript,18.5
+Easy,Testing/QA,Medium,Automation,2.6
+Easy,Testing/QA,High,Python,2.7
+Easy,Documentation,Low,Linux|API Design,1.5
+Medium,Documentation,Medium,Docker|Linux|API Design|SQL,4.9
+Hard,Data/ML,Critical,Data Analysis|Python,25.5
+Hard,Backend,Critical,Django|API Design|SQL,29.7
+Hard,Design,Medium,UI/UX,15.9
+Medium,Backend,Low,Python,8.1
+Hard,Design,High,UI/UX,17.0
+Medium,Design,Low,UI/UX,6.2
+Easy,Backend,Critical,Django|SQL|Python|API Design,4.7
+Medium,Testing/QA,Low,Python,7.3
+Hard,Data/ML,Critical,SQL|Data Analysis,24.9
+Easy,Design,Critical,HTML/CSS|UI/UX,3.7
+Hard,Data/ML,Medium,SQL|Python|Data Analysis|Machine Learning,32.6
+Easy,Backend,High,API Design|Python|Django,4.3
+Easy,Backend,Medium,Django|Python,3.4
+Easy,Design,High,HTML/CSS|UI/UX,3.2
+Easy,Design,Critical,UI/UX|HTML/CSS,2.8
+Medium,Documentation,High,Linux|Docker,5.4
+Medium,Frontend,High,React,11.5
+Medium,Backend,Medium,API Design,9.2
+Easy,Documentation,Critical,Linux,2.2
+Easy,Data/ML,Medium,Machine Learning|SQL|API Design,4.3
+Medium,Data/ML,High,Machine Learning,10.6
+Medium,Backend,Medium,Django|SQL,10.5
+Medium,Data/ML,Low,Data Analysis|Python|Machine Learning|SQL,12.0
+Hard,Backend,Low,Python|Django|API Design,22.7
+Hard,DevOps,High,AWS|Docker|Linux|CI/CD,25.0
+Easy,Testing/QA,Medium,Automation|Testing|Python|React,3.2
+Easy,DevOps,Critical,Docker|Linux,3.1
+Easy,Frontend,Medium,JavaScript|React|HTML/CSS|Python,4.3
+Hard,Documentation,Critical,Docker,14.1
+Medium,Backend,Medium,Python|API Design|Django,9.3
+Easy,Data/ML,Medium,SQL|Data Analysis|Python|Machine Learning,4.4
+Easy,Design,Critical,UI/UX|API Design,3.1
+Easy,Data/ML,Critical,Python,3.2
+Medium,Design,High,HTML/CSS|Docker,8.1
+Hard,Data/ML,Critical,Machine Learning|Data Analysis|SQL,35.5
+Easy,Testing/QA,High,Python|UI/UX,2.7
+Easy,Documentation,Medium,Linux,1.2
+Medium,Backend,Critical,Python|API Design,13.4
+Easy,Testing/QA,High,Automation|Python|Testing,3.5
+Easy,Documentation,High,Linux|API Design|Docker,2.6
+Easy,Testing/QA,Critical,Python|Django,2.3
+Easy,Frontend,High,React|HTML/CSS,3.5
+Easy,Testing/QA,Low,Python,2.9
+Easy,Data/ML,High,Python|Data Analysis|Machine Learning|SQL,4.3
+Easy,Backend,Medium,Django,3.8
+Hard,Backend,High,SQL|Django|Python|API Design,27.6
+Hard,Documentation,Medium,Docker|Linux,12.4
+Easy,Documentation,Medium,API Design|Linux|CI/CD,1.7
+Easy,Documentation,Critical,Linux|Docker|API Design,2.5
+Medium,Backend,High,Django|Python,8.2
+Medium,Testing/QA,Medium,Python,8.0
+Hard,Data/ML,Medium,Machine Learning|Data Analysis,26.2
+Medium,Data/ML,Medium,Python,9.4
+Medium,Design,High,HTML/CSS|UI/UX,6.7
+Easy,DevOps,Low,CI/CD|Linux,2.8
+Medium,Documentation,Low,API Design,5.6
+Medium,Design,Medium,HTML/CSS,5.1
+Medium,Testing/QA,Medium,Testing|Python|JavaScript,11.3
+Medium,Documentation,Critical,Docker|Linux|API Design,6.2
+Hard,Data/ML,Critical,Python|Machine Learning|SQL|Data Analysis,36.8
+Hard,Documentation,Critical,Docker|Linux,14.6
+Easy,DevOps,Medium,AWS|Linux|CI/CD,3.4
+Hard,DevOps,Critical,CI/CD,24.6
+Easy,DevOps,Medium,CI/CD|Docker,3.3
+Medium,Backend,Low,Python|Django|API Design|SQL,9.9
+Easy,Data/ML,Critical,Data Analysis|Machine Learning|Python|SQL,5.5
+Easy,Testing/QA,High,Python,2.9
+Easy,Frontend,Medium,HTML/CSS|JavaScript|React,3.4
+Hard,Testing/QA,Medium,Automation,19.1
+Medium,Data/ML,Low,SQL|Data Analysis|Machine Learning|Docker,12.4
+Easy,Frontend,Medium,React|JavaScript|HTML/CSS,3.9
+Medium,Design,Medium,HTML/CSS,7.7
+Easy,Backend,High,Django|SQL|API Design,4.0
+Hard,Testing/QA,Critical,Testing|Linux,14.8
+Easy,Data/ML,Low,Data Analysis|Python,3.7
+Medium,Frontend,Medium,JavaScript|React|HTML/CSS|Automation,8.5
+Easy,Design,Critical,UI/UX,3.1
+Medium,Testing/QA,Medium,Testing|Python|SQL,11.1
+Easy,Frontend,Critical,React|JavaScript,2.6
+Hard,Documentation,Low,API Design|Machine Learning,13.6
+Hard,Testing/QA,Critical,Automation|Python,23.0
+Medium,Documentation,High,Linux|API Design|Docker,6.3
+Medium,Data/ML,Critical,Machine Learning|SQL|Python|Data Analysis,17.0
+Easy,Frontend,Critical,JavaScript|React|HTML/CSS,4.4
+Hard,DevOps,Medium,Docker|AWS|CI/CD,23.1
+Hard,Design,Medium,HTML/CSS|UI/UX,17.1
+Easy,Data/ML,High,Python|SQL|Machine Learning|Data Analysis,4.3
+Hard,Data/ML,Medium,SQL|Python|Machine Learning|Data Analysis,25.9
+Medium,Frontend,Medium,React,9.2
+Medium,Design,Critical,UI/UX,9.6
+Medium,Frontend,Low,JavaScript|HTML/CSS,7.2
+Medium,Frontend,Medium,HTML/CSS,8.0
+Hard,Frontend,Critical,JavaScript,19.2
+Hard,Documentation,Medium,Linux|API Design|Docker,10.7
+Medium,Data/ML,High,SQL|Data Analysis|Machine Learning|Python,11.3
+Easy,Data/ML,Low,SQL,3.7
+Easy,Testing/QA,Critical,Automation|Python,2.8
+Easy,DevOps,Medium,CI/CD|Linux|JavaScript,3.4
+Easy,Data/ML,High,Data Analysis|Python,4.7
+Easy,Data/ML,Low,Python|SQL|Data Analysis,5.1
+Hard,Backend,Critical,API Design|SQL|React,20.3
+Easy,Documentation,Low,Linux,1.5
+Hard,Testing/QA,Critical,Testing|Automation|Python,21.9
+Hard,DevOps,High,CI/CD|Django,25.4
+Medium,Testing/QA,Medium,Python,7.5
+Hard,Data/ML,Critical,Python,22.1
+Medium,DevOps,High,AWS|Machine Learning,8.0
+Medium,Backend,Low,Python|API Design,8.8
+Hard,DevOps,Medium,AWS|Linux,16.6
+Hard,Backend,Low,SQL|API Design|Django,32.4
+Medium,DevOps,High,AWS|Testing,7.2
+Medium,DevOps,Medium,AWS|CI/CD|Linux|Docker,10.8
+Easy,Documentation,Medium,Docker|API Design,2.1
+Easy,DevOps,High,AWS|Docker|Linux,4.3
+Easy,Documentation,Critical,Docker|Linux|API Design,2.6
+Medium,Frontend,Critical,React|HTML/CSS,14.2
+Hard,DevOps,Low,CI/CD|AWS,17.4
+Easy,Data/ML,High,Data Analysis|Python|SQL,4.3
+Easy,Data/ML,Critical,Machine Learning|SQL|Python,5.5
+Medium,Documentation,Medium,API Design,5.6
+Medium,Data/ML,High,SQL|Data Analysis|Python,13.0
+Easy,DevOps,Critical,Linux,3.3
+Medium,Frontend,High,JavaScript,9.4
+Medium,Data/ML,Medium,Machine Learning|Python,9.5
+Easy,DevOps,Low,Docker|Linux|AWS|CI/CD|UI/UX,4.4
+Medium,Data/ML,Low,Python|Machine Learning|Data Analysis|API Design,12.1
+Medium,Documentation,Medium,API Design|Linux|Docker,4.7
+Medium,Documentation,Low,Linux,4.5
+Hard,Design,Low,HTML/CSS|UI/UX,15.4
+Easy,DevOps,Low,Linux|AWS|Docker,5.4
+Medium,DevOps,High,AWS|Linux|Docker,7.6
+Easy,Documentation,High,Linux|React,1.4
+Hard,Design,Low,UI/UX|HTML/CSS,17.8
+Hard,Frontend,Low,React|JavaScript|HTML/CSS,19.9
+Medium,Testing/QA,Critical,Automation|Data Analysis,7.8
+Hard,Backend,Critical,Django,20.4
+Easy,DevOps,Critical,Docker|CI/CD,3.6
+Easy,Frontend,Medium,JavaScript|HTML/CSS|React,3.2
+Hard,Frontend,High,React,25.3
+Easy,Design,High,HTML/CSS|UI/UX,3.0
+Medium,Backend,High,Python|API Design|Django|SQL,9.5
+Easy,Design,High,UI/UX|HTML/CSS,2.6
+Easy,Backend,Medium,Python|Django|SQL|Testing,5.0
+Easy,Design,Critical,HTML/CSS,3.6
+Medium,Testing/QA,Medium,Python|Automation|Testing,7.8
+Medium,Data/ML,High,Data Analysis|Python|Django,12.8
+Medium,Design,Critical,HTML/CSS|UI/UX|AWS,8.7
+Hard,Data/ML,Low,Data Analysis,22.1
+Medium,Data/ML,Low,Machine Learning|Python|SQL|Data Analysis,9.8
+Medium,Testing/QA,Medium,Automation|Python,9.7
+Medium,Frontend,Low,React|JavaScript|HTML/CSS,8.9
+Easy,Design,Low,HTML/CSS,3.1
+Medium,Frontend,Critical,React,7.5
+Medium,Frontend,High,JavaScript,9.3
+Hard,Testing/QA,High,Python,12.7
+Easy,Backend,High,Python|React,3.6
+Hard,DevOps,High,Docker|CI/CD,22.5
+Hard,Testing/QA,Low,Testing|Python|Automation,18.6
+Medium,Frontend,Low,HTML/CSS|JavaScript,6.6
+Hard,Backend,Critical,SQL|Python,26.2
+Hard,Testing/QA,Low,Testing,13.6
+Medium,DevOps,High,Docker|AWS,9.7
+Easy,Documentation,Medium,Linux|Docker|API Design|Machine Learning,1.9
+Easy,Frontend,High,React|HTML/CSS,3.1
+Easy,Testing/QA,Low,Python,3.7
+Hard,Testing/QA,Low,Automation,16.4
+Easy,Testing/QA,Critical,Python,2.4
+Hard,Backend,High,SQL|Python,19.3
+Easy,Design,Low,UI/UX|CI/CD,2.4
+Easy,Backend,Critical,Django|SQL|API Design|Python,4.2
+Easy,Frontend,Low,JavaScript|HTML/CSS,2.8
+Hard,Frontend,High,HTML/CSS|React,23.7
+Medium,DevOps,Low,CI/CD|AWS|Linux|Python,11.6
+Medium,Backend,Low,API Design|Django|Python|SQL|React,9.3
+Medium,Testing/QA,Critical,Testing|Automation|SQL,10.0
+Hard,Testing/QA,Critical,Testing|Python|Automation,20.8
+Easy,Documentation,Low,Linux,2.0
+Hard,Backend,Critical,Python|SQL|API Design|Django,29.1
+Easy,Backend,Medium,API Design|Python|SQL|AWS,3.6
+Easy,Design,Medium,HTML/CSS|UI/UX,4.1
+Easy,Backend,High,Python|API Design|Django,4.6
+Hard,Design,Medium,UI/UX|HTML/CSS,13.7
+Medium,Documentation,Medium,API Design|Linux,3.9
+Medium,Documentation,Medium,Linux|Machine Learning,4.4
+Easy,Backend,Low,Python|SQL|JavaScript,3.4
+Medium,DevOps,Critical,Linux|Docker,8.4
+Easy,Frontend,Critical,HTML/CSS|React|JavaScript,3.6
+Medium,Testing/QA,Critical,Testing|Automation,9.3
+Easy,DevOps,Low,Docker,3.0
+Medium,Frontend,Low,JavaScript,6.2
+Medium,Testing/QA,High,Automation|Testing,6.3
+Medium,Documentation,Low,API Design,4.5
+Hard,Documentation,Low,Docker|API Design|Linux|Machine Learning,10.6
+Hard,DevOps,Critical,Linux|Docker|AWS|CI/CD|React,32.0
+Easy,Design,Critical,UI/UX,3.0
+Hard,Backend,High,API Design|Python|Django,20.1
+Hard,Design,Medium,HTML/CSS,19.6
+Medium,Backend,Medium,API Design|Django|SQL,9.7
+Easy,Testing/QA,Low,Python,2.3
+Medium,Testing/QA,Critical,Automation|Testing|Python|Linux,11.3
+Medium,Backend,Medium,SQL|Django,9.1
+Easy,Testing/QA,Low,Testing|Automation,2.6
+Medium,DevOps,Medium,AWS|Docker|CI/CD|Linux,11.2
+Medium,Backend,Low,Python|API Design|SQL,11.5
+Hard,Backend,Medium,Django|API Design,19.0
+Hard,Documentation,High,Linux|API Design,13.8
+Easy,DevOps,Low,Linux|CI/CD|AWS,3.5
+Easy,Backend,High,Django|SQL|Python|API Design,4.2
+Medium,Data/ML,Medium,Data Analysis|Python|SQL,11.4
+Easy,Testing/QA,Medium,Automation|Testing|SQL,3.5
+Easy,Design,Medium,HTML/CSS|UI/UX|Django,2.5
+Hard,Testing/QA,High,Testing|Automation|Python,12.9
+Easy,Testing/QA,Low,Automation,2.6
+Medium,Testing/QA,Low,Testing|Python,6.0
+Hard,Backend,Low,Python|Django,16.7
+Medium,Design,Critical,HTML/CSS|UI/UX|JavaScript,8.3
+Hard,Documentation,Low,Linux|Docker|API Design,10.6
+Easy,Data/ML,Low,SQL|Python|Machine Learning,3.6
+Medium,Design,Critical,UI/UX|HTML/CSS,7.1
+Medium,Testing/QA,Critical,Python|Automation|Testing,8.3
+Hard,Data/ML,High,Machine Learning|SQL|Data Analysis|Python,32.0
+Medium,DevOps,Medium,AWS|Docker|Linux|Testing,9.6
+Hard,Frontend,High,JavaScript|React,24.3
+Medium,Data/ML,Low,SQL|Python|Machine Learning|Data Analysis,12.9
+Hard,Design,High,UI/UX|HTML/CSS,16.3
+Medium,Documentation,Critical,API Design|Linux|Docker,8.2
+Easy,Design,High,HTML/CSS,3.2
+Easy,Testing/QA,Medium,Python|Testing|Automation,3.4
+Medium,Testing/QA,Medium,Testing|Automation|Python|React,8.4
+Medium,Data/ML,High,Data Analysis|Python|SQL|Machine Learning,18.0
+Hard,Frontend,Low,React|HTML/CSS,17.5
+Hard,Frontend,Medium,JavaScript|React|HTML/CSS,24.3
+Medium,DevOps,Low,CI/CD|AWS|Docker|Linux,11.4
+Easy,Testing/QA,Critical,Python|React,2.8
+Easy,Data/ML,High,SQL|Python,5.2
+Hard,Frontend,High,JavaScript|HTML/CSS|React,18.0
+Medium,Documentation,Medium,Docker|Linux|API Design,5.9
+Easy,Design,Medium,UI/UX,2.5
+Hard,Documentation,Low,API Design|Docker,12.1
+Hard,Backend,Critical,Django,20.2
+Easy,Frontend,Medium,JavaScript|HTML/CSS,4.1
+Medium,DevOps,Medium,AWS|Docker,10.3
+Easy,Data/ML,High,SQL|Python,4.3
+Medium,DevOps,Critical,Linux|CI/CD|Docker,11.7
+Medium,Documentation,Medium,Docker,5.5
+Medium,Design,High,HTML/CSS,6.3
