@@ -95,7 +95,7 @@ If activation is blocked: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy B
 ```powershell
 streamlit run app.py
 ```
-The browser opens at http://localhost:8501. On the first launch the database and the ML model are created
+The browser opens at [http://localhost:8501](https://team-workload-optimizer-nx8vpbdwbfvfrzbfhxc28n.streamlit.app/). On the first launch the database and the ML model are created
 automatically (a few seconds); sample data appears immediately.
 
 ## 11. Testing
